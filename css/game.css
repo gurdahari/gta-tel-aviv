@@ -58,7 +58,7 @@ html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);overflow:hi
 .items{display:flex;flex-wrap:wrap;gap:.7em;margin-top:1.5em;align-items:center}
 .btn{font:700 1.75em/1 Karantina,sans-serif;color:var(--ink);background:rgba(20,17,13,.72);border:0;border-radius:.3em;padding:.46em .85em .4em;cursor:pointer;transition:background .15s,color .15s}
 .btn:hover,.btn:focus-visible{background:var(--ink);color:#14110d;outline:none}.btn.main{background:var(--sun);color:#1d1206}.btn.main:hover,.btn.main:focus-visible{background:#ffd27a}
-.note{color:var(--dim);font-size:.8em;line-height:1.5;margin-top:1.4em;max-width:70em}.note .warn{color:var(--sun);font-size:1.35em;font-weight:600;margin-bottom:.3em}
+.note{color:var(--dim);font-size:.8em;line-height:1.5;margin-top:1.4em;max-width:70em}.note .dev{color:var(--ink);font-size:1.15em;font-weight:600;margin-bottom:.2em}.note .warn{color:var(--sun);font-size:1.35em;font-weight:600;margin-bottom:.3em}
 .bar{height:.42em;border-radius:1em;background:rgba(255,255,255,.16);overflow:hidden;margin-top:1.4em;max-width:26em}.bar i{display:block;height:100%;width:0;background:var(--sun);transition:width .25s}
 .lbl{margin-top:.6em;font-weight:600}
 .rows{display:grid;grid-template-columns:max-content auto;gap:.75em 1.4em;align-items:center;margin-top:1.2em;max-width:60em}.rows>span{font-weight:600}

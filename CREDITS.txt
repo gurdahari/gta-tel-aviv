@@ -1,5 +1,7 @@
 # Credits and licences
 
+**Developer: Gur Dahari** (מפתח: גור דהרי)
+
 **GTA TEL AVIV is an unofficial fan game without commercial use.** It is not made by, supported by or connected to Rockstar Games or Take-Two Interactive. GTA and Grand Theft Auto are trademarks of Take-Two Interactive Software; nothing from their games is used here.
 
 The game's own code, vehicles, buildings, sounds, music, texts and characters' names were made for this project. All characters are invented.
