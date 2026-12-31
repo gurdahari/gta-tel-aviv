@@ -23,7 +23,7 @@ The game's own code, vehicles, buildings, sounds, music, texts and characters' n
 | Numbers that say which line fits which moment | made with the sentence model multilingual-e5-large-instruct by Liang Wang, Nan Yang and others (Microsoft), huggingface.co/intfloat | MIT |
 | Rapier physics | Dimforge | Apache 2.0 |
 
-Names and marks of shops, restaurants, companies and products belong to their owners. They only show the real street of December 2026: there is no connection to any of them and no endorsement by any of them. `BRANDS.real` in game/data/brands.js switches every one of them off. The files in tools/map/logos: drawn for this game after the real mark (marks.py), or taken from Simple Icons (CC0 1.0), theSVG (thesvg.org, MIT), Wikimedia Commons and Hebrew Wikipedia; the source of each is in tools/map/brands.tsv and logos/src.json.
+Names and marks of shops, restaurants, companies and products belong to their owners. They only show the real street of December 2026: there is no connection to any of them and no endorsement by any of them. `BRANDS.real` in game/data/brands.js switches every one of them off. The files in tools/map/logos: drawn for this game after the real mark (marks.py), or taken from Simple Icons (CC0 1.0), theSVG (thesvg.org, MIT), the collections svg-logos by detain, brands-logo by ln-dev7 (rakibulism) and open-bus-map-search by The Public Knowledge Workshop (all MIT), dashboard-icons by homarr-labs (Apache 2.0), Wikimedia Commons and Hebrew Wikipedia; the source of each is in tools/map/brands.tsv and logos/src.json.
 Aerial and street photos were only looked at while building; none is stored in the repo or in the game.
 
 ## Licence texts
