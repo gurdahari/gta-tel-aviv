@@ -10,6 +10,8 @@
 
 הכי טוב במחשב עם Chrome, ‏Edge או Firefox עדכני. בטלפון ובטאבלט יש כפתורים על המסך, אבל המשחק כבד בשבילם.
 
+**רדיו ברכב** — בתחנת ״מיקס ישראלי״ יש ארבעה קטעים מקוריים בסגנונות פופ, מוזיקה ים־תיכונית, האוס והיפ־הופ. לחיצה על **R** מחליפה תחנה, לחיצה ארוכה מכבה או מדליקה את הרדיו ו־**Y** מדלג לקטע הבא. כדי לנגן קבצים מהמחשב, בחרו בהגדרות ← הרדיו שלי ← הוספת קבצים.
+
 ## להוריד למחשב
 
 | מחשב | קובץ להורדה | גודל |
@@ -18,7 +20,7 @@
 | Mac עם שבב Apple (M1 ומעלה), macOS 13 ומעלה | [GTA-TEL-AVIV-Mac-Apple.dmg](https://github.com/gurdahari/gta-tel-aviv/raw/downloads/GTA-TEL-AVIV-Mac-Apple.dmg) | 91 MB |
 | Mac עם מעבד Intel, macOS 13 ומעלה | [GTA-TEL-AVIV-Mac-Intel.dmg](https://github.com/gurdahari/gta-tel-aviv/raw/downloads/GTA-TEL-AVIV-Mac-Intel.dmg) | 101 MB |
 
-- בהפעלה הראשונה המשחק עצמו יורד, עוד כ-140 MB. אחר כך משחקים גם בלי אינטרנט, וכשיש חיבור המשחק מתעדכן לבד.
+- בהפעלה הראשונה יורדים עוד כ־156 MB של קובצי המשחק. אחר כך אפשר לשחק גם בלי אינטרנט. כשיש חיבור, עדכונים יורדים ברקע ונכנסים לתוקף בהפעלה הבאה.
 - **Windows** מזהיר, כי לתוכנה אין חתימה בתשלום: אם הדפדפן שואל, לשמור את הקובץ (Keep), ואחרי הפתיחה לבחור "מידע נוסף" (More info) ואז "הפעל בכל זאת" (Run anyway).
 - **Mac:** לפתוח את הקובץ, לגרור את המשחק אל Applications ולהפעיל משם. אם הפתיחה נחסמת: הגדרות המערכת (System Settings), פרטיות ואבטחה (Privacy & Security), ושם לאשר פתיחה בכל זאת (Open Anyway).
 
@@ -36,6 +38,8 @@ An unofficial, non-commercial fan game: an open world on the real streets around
 
 A computer with a current Chrome, Edge or Firefox is best. Phones and tablets have controls on the screen, but the game is heavy for them. The first visit loads several dozen MB.
 
+**Car radio** — Israeli Mix plays four original tracks spanning dance-pop, Mediterranean pop, house and hip-hop. Press **R** to change stations, hold **R** to switch the radio on or off, or press **Y** to skip a track. To play songs from your own device, open Settings → My Radio → Add files.
+
 ## Download for your computer
 
 | Computer | Download | Size |
@@ -44,7 +48,7 @@ A computer with a current Chrome, Edge or Firefox is best. Phones and tablets ha
 | Mac with an Apple chip (M1 or newer), macOS 13 or newer | [GTA-TEL-AVIV-Mac-Apple.dmg](https://github.com/gurdahari/gta-tel-aviv/raw/downloads/GTA-TEL-AVIV-Mac-Apple.dmg) | 91 MB |
 | Mac with an Intel processor, macOS 13 or newer | [GTA-TEL-AVIV-Mac-Intel.dmg](https://github.com/gurdahari/gta-tel-aviv/raw/downloads/GTA-TEL-AVIV-Mac-Intel.dmg) | 101 MB |
 
-- The first start loads the game itself, about 140 MB more. After that it plays without internet, and renews itself when there is a connection.
+- The first launch downloads about 156 MB of game files. After that you can play offline. When connected, the game downloads updates in the background and applies them on the next launch.
 - **Windows** warns, because the program has no paid signature: if the browser asks, choose "Keep", and after opening the file "More info", then "Run anyway".
 - **Mac:** open the file, drag the game to Applications and start it there. If it is blocked: System Settings, Privacy & Security, "Open Anyway".
 

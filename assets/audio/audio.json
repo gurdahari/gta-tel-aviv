@@ -284,5 +284,9 @@
 "boom_2_loop":{"file":"boom_2_loop.mp3","loop":true,"gain":0.518,"kind":"music","loopStart":0.1,"loopEnd":18.56},
 "boom_3_loop":{"file":"boom_3_loop.mp3","loop":true,"gain":0.386,"kind":"music","loopStart":0.1,"loopEnd":15.1},
 "boom_4_loop":{"file":"boom_4_loop.mp3","loop":true,"gain":0.323,"kind":"music","loopStart":0.1,"loopEnd":20.673333333},
-"radio_static":{"file":"radio_static.mp3","loop":false,"gain":0.378,"kind":"ui"}
+"radio_static":{"file":"radio_static.mp3","loop":false,"gain":0.378,"kind":"ui"},
+"radio_tlv_1":{"file":"radio_tlv_1.mp3","loop":false,"gain":0.5,"kind":"radio","title":"Neon on the Promenade","titleHe":"ניאון בטיילת","station":"tlv"},
+"radio_tlv_2":{"file":"radio_tlv_2.mp3","loop":false,"gain":0.5,"kind":"radio","title":"Friday in Jaffa","titleHe":"שישי ביפו","station":"tlv"},
+"radio_tlv_3":{"file":"radio_tlv_3.mp3","loop":false,"gain":0.5,"kind":"radio","title":"Ayalon North","titleHe":"איילון צפון","station":"tlv"},
+"radio_tlv_4":{"file":"radio_tlv_4.mp3","loop":false,"gain":0.5,"kind":"radio","title":"Florentin Sunset","titleHe":"שקיעה בפלורנטין","station":"tlv"}
 }
