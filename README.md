@@ -8,7 +8,9 @@
 | Mac עם שבב Apple (M1 ומעלה), macOS 13 ומעלה | [GTA-TEL-AVIV-Mac-Apple.dmg](https://github.com/gurdahari/gta-tel-aviv/raw/downloads/GTA-TEL-AVIV-Mac-Apple.dmg) | 91 MB |
 | Mac עם מעבד Intel, macOS 13 ומעלה | [GTA-TEL-AVIV-Mac-Intel.dmg](https://github.com/gurdahari/gta-tel-aviv/raw/downloads/GTA-TEL-AVIV-Mac-Intel.dmg) | 101 MB |
 
-בהפעלה הראשונה התוכנה טוענת את המשחק (כ־140 MB). אחר כך אפשר לשחק גם בלי אינטרנט, והיא מתעדכנת לבד.
+בהפעלה הראשונה יורדים כ־156 MB של קובצי המשחק. אחר כך אפשר לשחק גם בלי אינטרנט. אם המשחק כבר מותקן, השאירו אותו פתוח עם חיבור לאינטרנט עד לסיום העדכון ברקע ופתחו אותו מחדש.
+
+**רדיו ברכב** — בתחנת ״מיקס ישראלי״ יש ארבעה קטעים מקוריים. לחצו על **R** להחלפת תחנה, החזיקו **R** לכיבוי או להדלקה ולחצו על **Y** לדילוג לקטע הבא.
 
 אין לתוכנה חתימה בתשלום, ולכן המחשב מזהיר בפעם הראשונה:
 - **Windows:** "More info" ("מידע נוסף") ואז "Run anyway" ("הפעל בכל זאת").
@@ -18,7 +20,9 @@
 
 The game itself, nothing to install: https://gurdahari.github.io/gta-tel-aviv/
 
-The three files are in the table above. At the first start the program loads the game (about 140 MB); afterwards it also runs without internet and renews itself.
+Choose a download from the table above. The first launch downloads about 156 MB of game files. After that you can play offline. If you already have the game, leave it running online while it downloads the update in the background, then restart it.
+
+**Car radio** — Israeli Mix has four original tracks. Press **R** to switch stations, hold **R** to turn the radio on or off, and press **Y** to skip a track.
 
 The program has no paid signature, so the computer warns once. **Windows:** "More info", then "Run anyway". **Mac:** drag the game into Applications, open it once, then System Settings, Privacy & Security, "Open Anyway".
 
