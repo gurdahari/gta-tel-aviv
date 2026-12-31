@@ -1,4 +1,4 @@
-{"source":"Microsoft Rocketbox avatars and motion capture (MIT licence), reduced, repainted and extended for Balagan on Kaplan",
+{"source":"Microsoft Rocketbox avatars and motion capture (MIT licence), reduced, repainted and extended for GTA Tel Aviv",
 "hero":{"pack": "hero.pack.json", "color": "hero_c.webp", "normal": "hero_n.webp"},
 "avatars":[
 {"id":"business_female_02","sex":"f","tags":["older","business"],"height":1.74,"top":1.729,"tint":true,"lods":[4929,1476,491],"cols":{"top":[73,36,32],"bottom":[26,21,16],"hair":[125,98,72],"shoes":[27,24,18],"skin":[213,157,128],"lum":{"card":0.1354,"scalp":0.1134,"bottom":0.0068}}},
