@@ -4,7 +4,7 @@
 
 <div dir="rtl">
 
-משחק מעריצים לא רשמי ולא מסחרי: עולם פתוח ברחובות האמיתיים סביב קפלן, הבימה, אבן גבירול, דיזנגוף, שרונה ועזריאלי, וחוף הים מהילטון עד פארק צ'ארלס קלור. במוצאי שבת, החל מ-19:00, ההפגנה בקפלן מתחילה לבד: בדרך כלל של השמאל, ומדי פעם של הימין. בעברית ובאנגלית.
+משחק מעריצים לא רשמי ולא מסחרי: עולם פתוח ברחובות האמיתיים סביב קפלן, הבימה, אבן גבירול, דיזנגוף, שרונה ועזריאלי, וחוף הים מהילטון עד פארק צ'ארלס קלור. בכל שבת בונים במה בקפלן, ובשעה 19:00 כבר מגיעים ההמונים: שבת אחת הפגנה של השמאל ושבת אחת של הימין. בעברית ובאנגלית.
 
 ## לשחק בדפדפן: https://gurdahari.github.io/gta-tel-aviv/
 
@@ -30,7 +30,7 @@
 
 ---
 
-An unofficial, non-commercial fan game: an open world on the real streets around Kaplan Street, Habima Square, Ibn Gabirol, Dizengoff, Sarona and the Azrieli Center in Tel Aviv, and the beach from the Hilton to Charles Clore Park. On Saturday evenings from 19:00 the demonstration happens by itself on Kaplan Street, usually the left, now and then the right. Hebrew and English. This repository holds only the finished game.
+An unofficial, non-commercial fan game: an open world on the real streets around Kaplan Street, Habima Square, Ibn Gabirol, Dizengoff, Sarona and the Azrieli Center in Tel Aviv, and the beach from the Hilton to Charles Clore Park. Every Saturday a stage goes up on Kaplan Street and at 19:00 the crowds are there: one Saturday the left, the next one the right. Hebrew and English. This repository holds only the finished game.
 
 ## Play in the browser: https://gurdahari.github.io/gta-tel-aviv/
 

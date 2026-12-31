@@ -3,7 +3,7 @@ import*as THREE from"../lib/three.module.min.js";var v3=(x,y,z)=>new THREE.Vecto
       vec3 grade(vec3 c,vec2 u){ c*=uExp*mix(1.,clamp(uEye.x*exp(-texture(tLu,vec2(.5)).r),uEye.y,uEye.z),uEye.w); float r=length((u-.5)*vec2(1.15,1.)); c*=1.-uG.w*smoothstep(.35,1.,r);
        { float l=dot(c,vec3(.2126,.7152,.0722)); c=mix(vec3(l),c,1.-.22*smoothstep(.8,6.,max(c.r,max(c.g,c.b)))); c=tone(max(c,0.)); }
        float l=dot(c,vec3(.2126,.7152,.0722)); c=mix(vec3(l),c,uG.x); c=max(c,0.); c=pow(c,vec3(1./2.2)); c=(c-.5)*uG.y+.5+vec3(.018,.004,-.02)*uG.z; c=mix(c,vec3(dot(c,vec3(.33))),uG2.z); c=mix(c,vec3(.55,.02,.02),uG2.x*smoothstep(.25,.85,r)); return c*(1.-uFade); }
-`;var Q={shadowTaps:5,cascades:3,interiors:true,normals:true,crisp:false};var C=THREE.ShaderChunk;var BASE=`
+`;var Q={shadowTaps:5,cascades:3,interiors:true,normals:true,crisp:false,fine:1};var C=THREE.ShaderChunk;var BASE=`
 uniform float uTime,uNight,uWet,uAmb,uFogD,uFogH,uLampK,uRoomK; uniform vec3 uSun,uSunCol,uFogCol,uFogSun,uGround,uIndoorCol,uSky[4]; uniform sampler2D uAO,uLight; uniform highp sampler2D uTer; uniform vec4 uMapR,uTerM;
 float terH(vec2 xz){return texture2D(uTer,vec2(xz.x-uTerM.x,-xz.y-uTerM.y)*uTerM.zw).r;}
 #ifndef HASHES
