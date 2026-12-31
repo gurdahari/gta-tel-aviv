@@ -1,0 +1,20 @@
+/* the wheel of actions and questions to the player; loaded from game.css */
+.lw{position:absolute;left:50%;top:52%;width:min(48em,96vw);height:min(27em,76vh);transform:translate(-50%,-50%) scale(.94);opacity:0;visibility:hidden;transition:opacity .12s,transform .16s cubic-bezier(.2,.9,.3,1);pointer-events:none}
+.lw.on{opacity:1;visibility:visible;transform:translate(-50%,-50%);pointer-events:auto}
+.lw .n{position:absolute;left:0;right:0;bottom:calc(100% + .35em);text-align:center;font:700 2.7em/1 Karantina,sans-serif;color:var(--sun);text-shadow:0 .06em .35em rgba(0,0,0,.9)}
+.lw .it{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;gap:.55em;max-width:14em;font:600 1.06em/1.2 Heebo,sans-serif;color:var(--ink);background:rgba(20,17,13,.88);border:0;border-radius:2em;padding:.5em .95em .5em .5em;text-align:start;box-shadow:0 0 0 1px rgba(255,255,255,.16),0 .2em .8em rgba(0,0,0,.35);cursor:pointer;transition:background .08s,transform .08s}
+.lw .it b,.lask button b{flex:none;display:grid;place-items:center;width:1.55em;height:1.55em;border-radius:50%;background:rgba(255,255,255,.16);font-weight:800;font-size:.86em}
+.lw .it.bad{background:rgba(92,28,18,.86)}.lw .it.grp{background:rgba(23,58,96,.88)}
+.lw .it.sel{background:var(--sun);color:#1d1206;transform:translate(-50%,-50%) scale(1.07)}.lw .it.sel b{background:rgba(0,0,0,.2)}
+.lask{position:absolute;left:50%;bottom:5.6em;transform:translateX(-50%);display:none;flex-direction:column;gap:.4em;width:min(34em,92vw);pointer-events:auto}.lask.on{display:flex}
+.lask .h{font:700 2em/1.05 Karantina,sans-serif;color:var(--sun);text-align:center;text-shadow:0 .06em .3em #000}
+.lask button{display:flex;gap:.7em;align-items:center;font:600 1.08em/1.3 Heebo,sans-serif;color:var(--ink);background:rgba(20,17,13,.86);border:0;border-radius:.55em;padding:.55em .8em;text-align:start;cursor:pointer}
+.lask button:hover{background:var(--sun);color:#1d1206}.lask .bar{height:.28em;border-radius:1em;background:rgba(255,255,255,.18);overflow:hidden}.lask .bar i{display:block;height:100%;background:var(--sun)}
+.touch .lw{top:50%;width:min(48em,94vw);height:min(22em,72vh)}.touch .lw .it b{display:none}.touch .lw .it{padding:.75em 1.1em}.touch .lask{bottom:1em;width:min(30em,56vw)}
+/* the small games of the groups in the street (js/life/pulse_game.js) */
+.lplay{position:absolute;left:50%;bottom:5.2em;transform:translateX(-50%);display:none;flex-direction:column;align-items:center;gap:.25em;width:min(35em,92vw)}.lplay.on{display:flex}
+.lplay .h{font:700 2.1em/1 Karantina,sans-serif;color:var(--sun);text-shadow:0 .06em .3em #000}.lplay canvas{width:100%;pointer-events:auto;touch-action:none}.lplay .p{font:600 .98em/1.3 Heebo,sans-serif;color:var(--ink);text-shadow:0 .05em .3em #000}
+.touch .lplay{bottom:.6em;width:min(30em,58vw)}
+/* what the hero writes to somebody (js/life/talkback.js) */
+.ltype{position:absolute;left:50%;bottom:8.4em;transform:translateX(-50%);display:none;width:min(30em,88vw);pointer-events:auto;z-index:5}.ltype.on{display:block}
+.ltype input{box-sizing:border-box;width:100%;font:600 1.3em/1.3 Heebo,sans-serif;color:var(--ink);background:rgba(20,17,13,.92);border:0;border-radius:2em;padding:.6em 1.1em;outline:0;box-shadow:inset 0 0 0 .12em var(--sun)}.ltype input::placeholder{color:rgba(255,255,255,.45)}

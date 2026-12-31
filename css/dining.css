@@ -1,0 +1,22 @@
+/* menu, bill and short questions (js/ui/card.js), drunk eyes, the television and what else belongs to eating out and to the hero's home */
+.card{position:absolute;display:none;pointer-events:auto;font-family:Heebo,Arial,sans-serif;line-height:1.25}
+.card.on{display:flex;flex-direction:column;animation:card .28s cubic-bezier(.2,.9,.3,1)}
+@keyframes card{from{transform:translateY(1.4em) rotate(-1deg);opacity:0}}
+.card .ch h3{margin:0;font:700 2.3em/1 Karantina,Heebo,sans-serif;letter-spacing:.01em}.card .ch p{margin:.25em 0 0;font-size:.86em;opacity:.72}
+.card .cl{overflow-y:auto;scrollbar-width:thin;overscroll-behavior:contain}
+.card .row{display:flex;align-items:baseline;gap:.6em;cursor:pointer}.card .row .m{flex:1;min-width:0}.card .row small{display:block;font-size:.8em;opacity:.66}
+.card .row .r{font-variant-numeric:tabular-nums;white-space:nowrap}.card .row.dim{opacity:.42}
+.card.menu,.card.bill{top:50%;right:3.4em;margin-top:-17.5em;width:24em;max-width:calc(100vw - 2em);max-height:35em;padding:1.5em 1.5em 1.1em;color:#2a211a;background:linear-gradient(176deg,#f8f1e0,#efe4cb);border-radius:.25em;box-shadow:0 1.2em 3em rgba(0,0,0,.5),0 0 0 .06em rgba(80,55,30,.35),inset 0 0 4em rgba(160,120,70,.16)}
+.card.menu .ch{border-bottom:.14em solid #a4452c;padding-bottom:.6em;margin-bottom:.35em}.card.menu .ch h3{color:#a4452c}
+.card .hd{margin:.75em 0 .15em;font:700 1.32em/1 Karantina,Heebo,sans-serif;color:#a4452c}
+.card.menu .row,.card.bill .row{padding:.28em .5em;margin:0 -.5em;border-radius:.3em}.card.menu .row.on,.card.bill .row.on{background:rgba(164,69,44,.14);box-shadow:inset .22em 0 0 #a4452c}[dir=rtl].card.menu .row.on,[dir=rtl].card.bill .row.on{box-shadow:inset -.22em 0 0 #a4452c}
+.card.menu .row .m span,.card.bill .row .m span{font-weight:600}.card .row .n{color:#a4452c;font-weight:800}.card .less{border:0;border-radius:50%;width:1.5em;height:1.5em;font:800 1em/1 Heebo;background:#a4452c;color:#fff;cursor:pointer}
+.card .row.buy{margin-top:.55em;padding:.5em .7em!important;background:#a4452c!important;color:#fff;font-weight:800}.card .row.buy .n{color:#fff}.card .row.buy.on{filter:brightness(1.18)}.card .row.buy.dim{opacity:.4}
+.card .cf{margin-top:.7em;padding-top:.5em;border-top:.06em dashed rgba(80,55,30,.4);font-size:.74em;opacity:.75}
+.card.bill{width:19em;margin-top:-15em;background:#fbfaf5;font-family:"Courier New",Heebo,monospace}.card.bill .ch{text-align:center;border-bottom:.08em dashed #777;padding-bottom:.6em}.card.bill .ch h3{color:#222}.card.bill .hd{color:#444;font:600 .9em Heebo}.card .flat{display:flex;justify-content:space-between;gap:1em;padding:.16em 0;font-size:.95em}.card .flat.sum{margin:.35em 0 .5em;padding-top:.4em;border-top:.08em dashed #777;font-weight:800;font-size:1.12em}
+.card.pick{bottom:7.2em;left:50%;transform:translateX(-50%);min-width:17em;max-width:min(34em,calc(100vw - 2em));padding:.75em .8em .7em;background:rgba(20,17,13,.84);color:var(--ink);border-radius:.8em;box-shadow:0 .4em 1.6em rgba(0,0,0,.4)}
+.card.pick .ch h3{font:700 1.12em/1.25 Heebo,sans-serif;margin:0 .3em .35em}.card.pick .ch p{margin:0 .35em .4em}.card.pick .row{padding:.42em .55em;border-radius:.5em}.card.pick .row.on{background:rgba(255,181,46,.2)}
+.card.pick .row b{flex:none;min-width:1.5em;height:1.5em;display:inline-grid;place-items:center;border-radius:.35em;background:var(--ink);color:#1a1510;font-size:.88em}.card.pick.on{animation:pick .2s ease-out}
+@keyframes pick{from{transform:translateX(-50%) translateY(.8em);opacity:0}}
+.touch .card.menu,.touch .card.bill{right:50%;transform:translateX(50%);margin-top:0;top:1em;max-height:calc(100vh - 2em)}
+@media(max-height:560px){.card.menu,.card.bill{top:.6em;margin-top:0;max-height:calc(100vh - 1.2em)}}
